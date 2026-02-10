@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oda Pap - Wholesale Delivery Mombasa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+        }
+        
+        .flyer {
+            width: 794px; /* A4 Width */
+            height: 1123px; /* A4 Height */
+            background: #ffffff;
+            border: none;
+            overflow: hidden;
+            position: relative;
+            color: #000;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Header */
+        .header {
+            padding: 15px 40px 10px;
+            text-align: center;
+            background: #000;
+            color: white;
+            position: relative;
+            flex: 0 0 auto;
+        }
+        
+        .logo-main {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: #ff6b00;
+            color: black;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 900;
+        }
+        
+        .logo-text h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+        
+        .logo-text h1 span {
+            color: #ff6b00;
+        }
+        
+        .tagline-main {
+            color: #ff6b00;
+            font-size: 1rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-top: 5px;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 10px 30px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+        }
+        
+        /* Hero Banner */
+        .hero-banner {
+            border: 3px solid #000;
+            padding: 10px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 15px;
+            background: #fff;
+            position: relative;
+        }
+        
+        .free-tag {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            padding: 5px 20px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+        
+        .hero-banner h2 {
+            font-size: 2rem;
+            font-weight: 900;
+            color: #000;
+            text-transform: uppercase;
+            line-height: 1;
+            margin: 5px 0;
+        }
+        
+        .hero-banner .amount {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #ff6b00;
+            display: block;
+            line-height: 0.9;
+        }
+        
+        .hero-banner .currency {
+            font-size: 1.8rem;
+            vertical-align: top;
+            color: #000;
+        }
+        
+        .hero-banner p {
+            font-size: 0.9rem;
+            color: #000;
+            font-weight: 600;
+            margin-top: 5px;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+            display: inline-block;
+        }
+        
+        /* Location Badges */
+        .location-section {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        
+        .location-badge {
+            flex: 1;
+            background: #f8f8f8;
+            border: 2px solid #000;
+            padding: 8px 12px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .location-icon {
+            font-size: 1.8rem;
+        }
+        
+        .location-text h3 {
+            color: #000;
+            font-size: 1rem;
+            font-weight: 800;
+            margin-bottom: 2px;
+        }
+        
+        .location-text p {
+            color: #555;
+            font-size: 0.75rem;
+            margin: 0;
+            line-height: 1.2;
+        }
+        
+        /* Products */
+        .section-title {
+            color: #000;
+            font-size: 1rem;
+            margin-bottom: 8px;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-bottom: 2px solid #000;
+            padding-bottom: 3px;
+            display: inline-block;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+        
+        .product-tag {
+            background: #fff;
+            border: 1px solid #000;
+            color: #000;
+            padding: 5px 4px;
+            border-radius: 6px;
+            text-align: center;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+        
+        .product-tag:hover {
+            background: #000;
+            color: #fff;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .feature {
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .feature-icon {
+            width: 35px;
+            height: 35px;
+            background: #000;
+            color: #ff6b00;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+        
+        .feature-text h4 {
+            color: #000;
+            font-size: 0.85rem;
+            font-weight: 800;
+            margin-bottom: 2px;
+        }
+        
+        .feature-text p {
+            color: #555;
+            font-size: 0.7rem;
+            margin: 0;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: #000;
+            color: #fff;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        .cta-section h3 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+            color: #fff;
+        }
+        
+        .website-btn {
+            display: inline-block;
+            background: #ff6b00;
+            color: #000;
+            padding: 8px 30px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 900;
+            text-decoration: none;
+            margin-top: 5px;
+            border: 2px solid #fff;
+        }
+        
+        /* Contact Footer */
+        .contact {
+            background: #f4f4f4;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 2px solid #000;
+            flex: 0 0 auto;
+        }
+        
+        .contact-left {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .contact-item .icon {
+            font-size: 1.2rem;
+        }
+        
+        .contact-item .text {
+            font-size: 0.65rem;
+            color: #666;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+        
+        .contact-item .value {
+            font-size: 1rem;
+            font-weight: 800;
+            color: #000;
+        }
+        
+        .wholesale-badge {
+            background: #000;
+            color: #fff;
+            padding: 8px 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+        
+        .wholesale-badge .main {
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        
+        @media print {
+            body { padding: 0; margin: 0; background: white; }
+            .flyer { border: none; width: 100%; height: 100%; }
+            .hero-banner { -webkit-print-color-adjust: exact; }
+            .website-btn { -webkit-print-color-adjust: exact; }
+            .header { -webkit-print-color-adjust: exact; background: #000 !important; color: white !important; }
+            .cta-section { -webkit-print-color-adjust: exact; background: #000 !important; color: white !important; }
+            .wholesale-badge { -webkit-print-color-adjust: exact; background: #000 !important; color: white !important; }
+            .logo-icon { -webkit-print-color-adjust: exact; background: #ff6b00 !important; }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="flyer">
+        
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <div class="logo-main">
+                    <div class="logo-icon">🛒</div>
+                    <div class="logo-text">
+                        <h1>ODA<span>PAP</span></h1>
+                    </div>
+                </div>
+                <p class="tagline-main">Wholesale Distributor</p>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            
+            <!-- Hero Banner -->
+            <div class="hero-banner">
+                <span class="free-tag">Wholesale Offer</span>
+                <h2>FREE DELIVERY</h2>
+                <span class="amount"><span class="currency">KSH</span> 3,000+</span>
+                <p>ON ALL ORDERS WITHIN MOMBASA</p>
+            </div>
+            
+            <!-- Location -->
+            <div class="location-section">
+                <div class="location-badge">
+                    <span class="location-icon">📍</span>
+                    <div class="location-text">
+                        <h3>MOMBASA ONLY</h3>
+                        <p>We deliver county-wide</p>
+                    </div>
+                </div>
+                <div class="location-badge">
+                    <span class="location-icon">⚡</span>
+                    <div class="location-text">
+                        <h3>SAME DAY</h3>
+                        <p>Fast delivery to your shop</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Products -->
+            <div style="text-align: center;">
+                <p class="section-title">📦 Wholesale Products:</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-tag">Skincare</div>
+                <div class="product-tag">Soaps</div>
+                <div class="product-tag">Hair Care</div>
+                <div class="product-tag">Cleaning</div>
+                <div class="product-tag">Candy</div>
+                <div class="product-tag">Snacks</div>
+                <div class="product-tag">Beverages</div>
+                <div class="product-tag">Baby Care</div>
+                <div class="product-tag">Oral Care</div>
+                <div class="product-tag">Cosmetics</div>
+                <div class="product-tag">Shoe Care</div>
+                <div class="product-tag">More...</div>
+            </div>
+            
+            <!-- Features -->
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <div class="feature-text">
+                        <h4>Best Prices</h4>
+                        <p>Unbeatable wholesale rates</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✅</div>
+                    <div class="feature-text">
+                        <h4>Genuine</h4>
+                        <p>100% authentic brands</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-text">
+                        <h4>Easy Order</h4>
+                        <p>Order online / WhatsApp</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔄</div>
+                    <div class="feature-text">
+                        <h4>Reliable</h4>
+                        <p>Consistent stock supply</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA -->
+            <div class="cta-section">
+                <h3>Start Ordering In Bulk Today!</h3>
+                <a href="https://odapap.com" class="website-btn">odapap.com</a>
+            </div>
+        </div>
+        
+        <!-- Contact Footer -->
+        <div class="contact">
+            <div class="contact-left">
+                <div class="contact-item">
+                    <div class="icon">📞</div>
+                    <div>
+                        <div class="text">Call / WhatsApp</div>
+                        <div class="value">0759 695 025</div>
+                    </div>
+                </div>
+            </div>
+            <div class="wholesale-badge">
+                <div class="main">WHOLESALE ONLY</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
